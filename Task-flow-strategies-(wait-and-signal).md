@@ -10,7 +10,7 @@ This loop is responsible to wake-up task that were put to sleep using message_no
 ## Flow strategies
 Each task can call strategies when needed. The programmer is responsible to use the right strategy at the right time.
 
-Message_wait : This strategy yield the cpu. In the LocalRepReq example, the client will use this strategy because that the server probably did not have the time to process the request just after the send.
+Message_wait : This strategy yield the cpu. In the LocalRepReq example, the client will use this strategy because the server probably did not have the time to process the request just after the send.
 
 Message_notify : This strategy will put the task to sleep if there is no message in the Q. Use this strategy just before receiving a message that could take a very long time to build. Do not use message_wait for this case because the task will go back to execution and still may not have any message in the Q, leading to busy looping.
 
