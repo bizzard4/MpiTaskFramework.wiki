@@ -8,7 +8,7 @@ One big feature of this framework is the capability to easily work on the flow o
 This loop is responsible to wake-up task that were put to sleep using message_notify. The loop will signal each task with messages in the Q. We used this technique to remove de possiblity for a task to go to sleep, but never wake-up (a deadlock). 
 
 ## Flow strategies
-Each task can call strategies when needed. The programmer is responsible to u se the right strategy at the right time.
+Each task can call strategies when needed. The programmer is responsible to use the right strategy at the right time.
 
 Message_wait : This strategy yield the cpu. In the LocalRepReq example, the client will use this strategy because that the server probably did not have the time to process the request just after the send.
 
