@@ -1,5 +1,5 @@
 # Task flow
-One big feature of this framework is the capability to easily work the flow of a program. To do so, we use 2 feature: 1) wait and signal loop 2) task flow strategies.
+One big feature of this framework is the capability to easily work on the flow of a program. To do so, we use 2 feature: 1) wait and signal loop 2) task flow strategies.
 
 ## Wait and signal
 This loop is responsible to wake-up task that were put to sleep using message_notify. The loop will signal each task with messages in the Q. We used this technique to remove de possiblity for a task to go to sleep, but never wake-up (a deadlock). 
